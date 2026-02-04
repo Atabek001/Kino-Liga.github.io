@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Посты — VK Moderation</title>
+  <link rel="stylesheet" href="../styles/app.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="brand">Kino-Liga</div>
+    <nav>
+      <a href="dashboard.html">Дашборд</a>
+      <a class="active" href="posts.html">Посты</a>
+      <a href="users.html">Пользователи</a>
+      <a href="#">Апелляции</a>
+      <a href="#">Токены</a>
+      <a href="#">Настройки</a>
+    </nav>
+  </aside>
+
+  <div class="content">
+    <header class="topbar">
+      <div>
+        <h1>Посты</h1>
+        <p>Фильтрация по статусу, автору и дате публикации.</p>
+      </div>
+      <div class="filters">
+        <button class="pill active">Все</button>
+        <button class="pill">Review</button>
+        <button class="pill">Deleted</button>
+        <button class="pill">Approved</button>
+      </div>
+    </header>
+
+    <section class="panel">
+      <div class="panel-body">
+        <div class="row">
+          <div>
+            <strong>Пост #1840</strong>
+            <p>"Новый розыгрыш" — отправлен на ручную проверку.</p>
+            <span class="tag warn">review</span>
+          </div>
+          <div class="row-actions">
+            <button class="pill">Одобрить</button>
+            <button class="pill danger">Удалить</button>
+            <button class="pill">Бан</button>
+          </div>
+        </div>
+        <div class="row">
+          <div>
+            <strong>Пост #1833</strong>
+            <p>"Подписывайтесь на канал" — удалён автоматически.</p>
+            <span class="tag danger">deleted</span>
+          </div>
+          <div class="row-actions">
+            <button class="pill">Восстановить</button>
+            <button class="pill">История</button>
+          </div>
+        </div>
+        <div class="row">
+          <div>
+            <strong>Пост #1827</strong>
+            <p>"Анонс премьеры" — одобрен.</p>
+            <span class="tag success">approved</span>
+          </div>
+          <div class="row-actions">
+            <button class="pill">Подробнее</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+</body>
+</html>

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Пользователи — VK Moderation</title>
+  <link rel="stylesheet" href="../styles/app.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="brand">Kino-Liga</div>
+    <nav>
+      <a href="dashboard.html">Дашборд</a>
+      <a href="posts.html">Посты</a>
+      <a class="active" href="users.html">Пользователи</a>
+      <a href="#">Апелляции</a>
+      <a href="#">Токены</a>
+      <a href="#">Настройки</a>
+    </nav>
+  </aside>
+
+  <div class="content">
+    <header class="topbar">
+      <div>
+        <h1>Пользователи</h1>
+        <p>История нарушений и статус блокировок.</p>
+      </div>
+      <div class="filters">
+        <input type="search" placeholder="Поиск по ID VK или имени" />
+        <button class="pill">Фильтры</button>
+      </div>
+    </header>
+
+    <section class="panel">
+      <div class="panel-body">
+        <div class="row">
+          <div>
+            <strong>@vk_user_120</strong>
+            <p>Блокировка на 30 дней, последняя активность вчера.</p>
+            <span class="tag danger">banned</span>
+          </div>
+          <div class="row-actions">
+            <button class="pill">История</button>
+            <button class="pill">Разбанить</button>
+          </div>
+        </div>
+        <div class="row">
+          <div>
+            <strong>@vk_user_884</strong>
+            <p>2 предупреждения, статус активный.</p>
+            <span class="tag success">active</span>
+          </div>
+          <div class="row-actions">
+            <button class="pill">История</button>
+            <button class="pill warn">Предупредить</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+</body>
+</html>
