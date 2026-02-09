@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dashboard — VK Moderation</title>
+  <link rel="stylesheet" href="../styles/app.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="brand">Kino-Liga</div>
+    <nav>
+      <a class="active" href="dashboard.html">Дашборд</a>
+      <a href="posts.html">Посты</a>
+      <a href="users.html">Пользователи</a>
+      <a href="#">Апелляции</a>
+      <a href="#">Токены</a>
+      <a href="#">Настройки</a>
+    </nav>
+  </aside>
+
+  <div class="content">
+    <header class="topbar">
+      <div>
+        <h1>Дашборд</h1>
+        <p>Активная группа: Kino-Liga | Модераторов онлайн: 3</p>
+      </div>
+      <button class="button">Добавить группу</button>
+    </header>
+
+    <section class="stats">
+      <div class="card">
+        <span>Посты в очереди</span>
+        <strong>128</strong>
+        <small>+24 за сутки</small>
+      </div>
+      <div class="card">
+        <span>Автоматические баны</span>
+        <strong>23</strong>
+        <small>за 24 часа</small>
+      </div>
+      <div class="card">
+        <span>Апелляции</span>
+        <strong>7</strong>
+        <small>ожидают решения</small>
+      </div>
+      <div class="card">
+        <span>Лимит API</span>
+        <strong>72%</strong>
+        <small>из 1000 запросов</small>
+      </div>
+    </section>
+
+    <section class="grid">
+      <div class="panel">
+        <div class="panel-header">
+          <h2>Очередь модерации</h2>
+          <a href="posts.html">Смотреть все</a>
+        </div>
+        <div class="panel-body">
+          <div class="row">
+            <div>
+              <strong>Пост #1829</strong>
+              <p>Обнаружены ключевые слова: «спам», «реклама»</p>
+            </div>
+            <div class="row-actions">
+              <button class="pill warn">Проверить</button>
+              <button class="pill">Одобрить</button>
+            </div>
+          </div>
+          <div class="row">
+            <div>
+              <strong>Пост #1824</strong>
+              <p>Совпадение с правилом: Emoji 💸</p>
+            </div>
+            <div class="row-actions">
+              <button class="pill danger">Удалить</button>
+              <button class="pill">Бан</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-header">
+          <h2>Апелляции</h2>
+          <a href="#">Открыть</a>
+        </div>
+        <div class="panel-body">
+          <div class="row compact">
+            <div>
+              <strong>@vkuser120</strong>
+              <p>Бан на 30 дней, апелляция ожидает решения.</p>
+            </div>
+            <button class="pill">Открыть</button>
+          </div>
+          <div class="row compact">
+            <div>
+              <strong>@vkuser884</strong>
+              <p>Бан навсегда, комментарий нарушает правила.</p>
+            </div>
+            <button class="pill">Открыть</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+</body>
+</html>
